@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+build/
+dist/
+*.spec
+output/
+scripts/wheelhouse/
+scripts/python.*.nupkg
+

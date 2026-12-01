@@ -1,0 +1,23 @@
+[
+  {"employee_id":"00003","full_name":"Nguyễn Thanh Xuân","gender":"Nam","company_start_date":"2021-06-14","contract_start_date":"2021-07-14"},
+  {"employee_id":"00004","full_name":"Nguyễn Văn Bách","gender":"Nam","company_start_date":"2019-05-15","contract_start_date":"2019-05-15"},
+  {"employee_id":"00009","full_name":"Vũ Đức Tùng","gender":"Nam","company_start_date":"2020-07-23","contract_start_date":"2020-08-24"},
+  {"employee_id":"00010","full_name":"Nguyễn Minh Tuấn","gender":"Nam","company_start_date":"2020-03-01","contract_start_date":"2020-03-01"},
+  {"employee_id":"00013","full_name":"Quách Văn Qúy","gender":"Nam","company_start_date":"2021-07-01","contract_start_date":"2021-08-01"},
+  {"employee_id":"00018","full_name":"Bùi Văn Đức","gender":"Nam","company_start_date":"2022-05-26","contract_start_date":"2022-06-26"},
+  {"employee_id":"00020","full_name":"Nguyễn Thu An","gender":"Nữ","company_start_date":"2022-09-05","contract_start_date":"2023-01-01"},
+  {"employee_id":"00021","full_name":"Trần Văn Huy","gender":"Nam","company_start_date":"2022-09-15","contract_start_date":"2022-10-15"},
+  {"employee_id":"00022","full_name":"Nguyễn Thọ Điệp","gender":"Nam","company_start_date":"2022-09-22","contract_start_date":"2022-10-22"},
+  {"employee_id":"00026","full_name":"Nguyễn Hồng Quân","gender":"Nam","company_start_date":"2022-12-07","contract_start_date":"2023-01-07"},
+  {"employee_id":"00028","full_name":"Bùi Anh Quân","gender":"Nam","company_start_date":"2023-03-01","contract_start_date":"2023-04-01"},
+  {"employee_id":"00031","full_name":"Nguyễn Thanh Hằng","gender":"Nữ","company_start_date":"2023-05-08","contract_start_date":"2023-06-08"},
+  {"employee_id":"00035","full_name":"Lê Bá Đại","gender":"Nam","company_start_date":"2023-06-19","contract_start_date":"2023-07-19"},
+  {"employee_id":"00040","full_name":"Phạm Thị Hồng","gender":"Nữ","company_start_date":"2023-09-18","contract_start_date":"2023-10-18"},
+  {"employee_id":"00042","full_name":"Lê Thị Khánh","gender":"Nữ","company_start_date":"2023-10-18","contract_start_date":"2023-11-18"},
+  {"employee_id":"00046","full_name":"Nguyễn Thanh Bình","gender":"Nam","company_start_date":"2024-05-20","contract_start_date":"2024-06-20"},
+  {"employee_id":"00048","full_name":"Nguyễn Bá Quân","gender":"Nam","company_start_date":"2024-07-01","contract_start_date":"2024-08-01"},
+  {"employee_id":"00050","full_name":"Mai Văn Tùng","gender":"Nam","company_start_date":"2024-08-19","contract_start_date":"2024-09-19"},
+  {"employee_id":"00051","full_name":"Nguyễn Văn Hưng","gender":"Nam","company_start_date":"2024-09-09","contract_start_date":"2025-11-19"},
+  {"employee_id":"00025","full_name":"Nguyễn Thị Thu Nga","gender":"Nữ","company_start_date":"2022-11-28","contract_start_date":"2022-12-28"},
+  {"employee_id":"00030","full_name":"Lê Bích Hạnh","gender":"Nữ","company_start_date":"2023-03-20","contract_start_date":"2023-04-20","childcare_from":"2025-12-29","childcare_to":"2026-12-29"}
+]

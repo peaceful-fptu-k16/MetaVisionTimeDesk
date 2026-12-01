@@ -1,0 +1,10 @@
+<svg width="720" height="128" viewBox="0 0 720 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="8" width="112" height="112" rx="30" fill="#0C4E9A"/>
+  <path d="M27 64C27 43.57 43.57 27 64 27C79.83 27 93.33 36.94 98.63 50.91" stroke="#B8CEE8" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="31" fill="white"/>
+  <path d="M64 43V64L80 73" stroke="#102F57" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="64" cy="64" r="4.5" fill="#E3424A"/>
+  <path d="M87 83L94 90L106 75" stroke="#44D5B5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="148" y="55" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="1"><tspan fill="#E3424A">META</tspan><tspan fill="#194F91"> VISION</tspan></text>
+  <text x="148" y="100" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="46" font-weight="700" fill="#102F57">Time<tspan fill="#1769E0">Desk</tspan></text>
+</svg>
